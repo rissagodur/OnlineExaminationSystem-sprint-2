@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Online Examination Test Suite">
+    <test name="Complete Project Testing">
+        <classes>
+            <class name="com.exam.tests.LoginTest"/>
+            <class name="com.exam.tests.DashBoardTest"/>
+            <class name="com.exam.tests.ExaminationTest"/>
+            <class name="com.exam.tests.ResultTest"/>
+            <class name="com.exam.tests.AdminTest"/>
+        </classes>
+    </test>
+</suite>

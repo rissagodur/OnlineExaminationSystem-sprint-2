@@ -1,0 +1,700 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="30" passed="25" failed="5" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-18T09:30:49 IST" name="Default suite" finished-at="2026-12-18T09:33:07 IST" duration-ms="138042">
+    <groups>
+    </groups>
+    <test started-at="2026-12-18T09:30:49 IST" name="Default test" finished-at="2026-12-18T09:33:07 IST" duration-ms="138042">
+      <class name="com.exam.tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.LoginTest@765d7657]" started-at="2026-12-18T09:30:49 IST" name="setup" finished-at="2026-12-18T09:30:59 IST" duration-ms="10337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validStudentLogin()[pri:1, instance:com.exam.tests.LoginTest@765d7657]" started-at="2026-12-18T09:30:59 IST" name="validStudentLogin" finished-at="2026-12-18T09:31:00 IST" duration-ms="623" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validStudentLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.LoginTest@765d7657]" started-at="2026-12-18T09:31:00 IST" name="tearDown" finished-at="2026-12-18T09:31:00 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.LoginTest@765d7657]" started-at="2026-12-18T09:31:00 IST" name="setup" finished-at="2026-12-18T09:31:02 IST" duration-ms="1874" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidStudentLogin()[pri:2, instance:com.exam.tests.LoginTest@765d7657]" started-at="2026-12-18T09:31:02 IST" name="invalidStudentLogin" finished-at="2026-12-18T09:31:03 IST" duration-ms="697" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidStudentLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.LoginTest@765d7657]" started-at="2026-12-18T09:31:03 IST" name="tearDown" finished-at="2026-12-18T09:31:03 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.LoginTest@765d7657]" started-at="2026-12-18T09:31:03 IST" name="setup" finished-at="2026-12-18T09:31:05 IST" duration-ms="2494" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="adminLogin()[pri:3, instance:com.exam.tests.LoginTest@765d7657]" started-at="2026-12-18T09:31:05 IST" name="adminLogin" finished-at="2026-12-18T09:31:06 IST" duration-ms="1055" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adminLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.LoginTest@765d7657]" started-at="2026-12-18T09:31:06 IST" name="tearDown" finished-at="2026-12-18T09:31:06 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.LoginTest@765d7657]" started-at="2026-12-18T09:31:06 IST" name="setup" finished-at="2026-12-18T09:31:08 IST" duration-ms="1849" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="emptyLoginFields()[pri:4, instance:com.exam.tests.LoginTest@765d7657]" started-at="2026-12-18T09:31:08 IST" name="emptyLoginFields" finished-at="2026-12-18T09:31:08 IST" duration-ms="367" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyLoginFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.LoginTest@765d7657]" started-at="2026-12-18T09:31:08 IST" name="tearDown" finished-at="2026-12-18T09:31:08 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.exam.tests.LoginTest -->
+      <class name="com.exam.tests.AdminTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:08 IST" name="setup" finished-at="2026-12-18T09:31:11 IST" duration-ms="2465" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAdminLogin()[pri:1, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:11 IST" name="verifyAdminLogin" finished-at="2026-12-18T09:31:12 IST" duration-ms="1180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAdminLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:12 IST" name="tearDown" finished-at="2026-12-18T09:31:12 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:12 IST" name="setup" finished-at="2026-12-18T09:31:15 IST" duration-ms="2547" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAdminDashboard()[pri:2, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:15 IST" name="verifyAdminDashboard" finished-at="2026-12-18T09:31:16 IST" duration-ms="1548" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAdminDashboard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:16 IST" name="tearDown" finished-at="2026-12-18T09:31:16 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:16 IST" name="setup" finished-at="2026-12-18T09:31:23 IST" duration-ms="6631" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegisteredStudents()[pri:3, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:23 IST" name="verifyRegisteredStudents" finished-at="2026-12-18T09:31:25 IST" duration-ms="2553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisteredStudents -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:25 IST" name="tearDown" finished-at="2026-12-18T09:31:25 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:25 IST" name="setup" finished-at="2026-12-18T09:31:33 IST" duration-ms="7572" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyExaminationQuestions()[pri:4, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:33 IST" name="verifyExaminationQuestions" finished-at="2026-12-18T09:31:35 IST" duration-ms="2610" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyExaminationQuestions -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:35 IST" name="tearDown" finished-at="2026-12-18T09:31:35 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:36 IST" name="setup" finished-at="2026-12-18T09:31:42 IST" duration-ms="6847" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="addExaminationQuestion()[pri:5, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:42 IST" name="addExaminationQuestion" finished-at="2026-12-18T09:31:44 IST" duration-ms="1397" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchWindowException">
+            <message>
+              <![CDATA[no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.108)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [58f3ce78534b293a2cce1140d5c04150, findElement {value=optionB, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63909}, goog:processID: 30244, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63909/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 58f3ce78534b293a2cce1140d5c04150]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.108)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [58f3ce78534b293a2cce1140d5c04150, findElement {value=optionB, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63909}, goog:processID: 30244, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63909/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 58f3ce78534b293a2cce1140d5c04150
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:496)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:490)
+at com.exam.tests.AdminTest.addExaminationQuestion(AdminTest.java:118)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addExaminationQuestion -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:44 IST" name="tearDown" finished-at="2026-12-18T09:31:44 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:44 IST" name="setup" finished-at="2026-12-18T09:31:46 IST" duration-ms="2498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="deleteExaminationQuestion()[pri:6, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:46 IST" name="deleteExaminationQuestion" finished-at="2026-12-18T09:31:48 IST" duration-ms="1514" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteExaminationQuestion -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:48 IST" name="tearDown" finished-at="2026-12-18T09:31:48 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:48 IST" name="setup" finished-at="2026-12-18T09:31:50 IST" duration-ms="1851" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyStudentResults()[pri:7, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:50 IST" name="verifyStudentResults" finished-at="2026-12-18T09:31:51 IST" duration-ms="877" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStudentResults -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:51 IST" name="tearDown" finished-at="2026-12-18T09:31:51 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:51 IST" name="setup" finished-at="2026-12-18T09:31:53 IST" duration-ms="2127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAdminLogout()[pri:8, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:53 IST" name="verifyAdminLogout" finished-at="2026-12-18T09:31:54 IST" duration-ms="1133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAdminLogout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.AdminTest@477b4cdf]" started-at="2026-12-18T09:31:54 IST" name="tearDown" finished-at="2026-12-18T09:31:54 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.exam.tests.AdminTest -->
+      <class name="com.exam.tests.ExaminationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:31:54 IST" name="setup" finished-at="2026-12-18T09:31:55 IST" duration-ms="1590" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyStartExam()[pri:1, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:31:55 IST" name="verifyStartExam" finished-at="2026-12-18T09:31:56 IST" duration-ms="948" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStartExam -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:31:56 IST" name="tearDown" finished-at="2026-12-18T09:31:56 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:31:56 IST" name="setup" finished-at="2026-12-18T09:31:59 IST" duration-ms="3054" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyQuestionDisplay()[pri:2, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:31:59 IST" name="verifyQuestionDisplay" finished-at="2026-12-18T09:32:01 IST" duration-ms="1176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyQuestionDisplay -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:32:01 IST" name="tearDown" finished-at="2026-12-18T09:32:01 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:32:01 IST" name="setup" finished-at="2026-12-18T09:32:04 IST" duration-ms="2887" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAnswerSelection()[pri:3, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:32:04 IST" name="verifyAnswerSelection" finished-at="2026-12-18T09:32:05 IST" duration-ms="1634" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAnswerSelection -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:32:05 IST" name="tearDown" finished-at="2026-12-18T09:32:05 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:32:05 IST" name="setup" finished-at="2026-12-18T09:32:09 IST" duration-ms="3981" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyNextQuestion()[pri:4, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:32:09 IST" name="verifyNextQuestion" finished-at="2026-12-18T09:32:11 IST" duration-ms="2018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNextQuestion -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:32:11 IST" name="tearDown" finished-at="2026-12-18T09:32:11 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:32:11 IST" name="setup" finished-at="2026-12-18T09:32:14 IST" duration-ms="2862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyPreviousQuestion()[pri:5, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:32:14 IST" name="verifyPreviousQuestion" finished-at="2026-12-18T09:32:17 IST" duration-ms="3216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPreviousQuestion -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:32:17 IST" name="tearDown" finished-at="2026-12-18T09:32:17 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:32:17 IST" name="setup" finished-at="2026-12-18T09:32:20 IST" duration-ms="3141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifySubmitExam()[pri:6, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:32:20 IST" name="verifySubmitExam" finished-at="2026-12-18T09:32:22 IST" duration-ms="1930" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySubmitExam -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.ExaminationTest@77c2494c]" started-at="2026-12-18T09:32:22 IST" name="tearDown" finished-at="2026-12-18T09:32:22 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.exam.tests.ExaminationTest -->
+      <class name="com.exam.tests.ResultTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:22 IST" name="setup" finished-at="2026-12-18T09:32:26 IST" duration-ms="3332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyResultPage()[pri:1, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:26 IST" name="verifyResultPage" finished-at="2026-12-18T09:32:29 IST" duration-ms="3241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyResultPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:29 IST" name="tearDown" finished-at="2026-12-18T09:32:29 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:29 IST" name="setup" finished-at="2026-12-18T09:32:35 IST" duration-ms="6142" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyTotalQuestions()[pri:2, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:35 IST" name="verifyTotalQuestions" finished-at="2026-12-18T09:32:37 IST" duration-ms="1980" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchWindowException">
+            <message>
+              <![CDATA[no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.108)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ba3d52ffcb64af45ac7524083a8cfb33, getAlertText {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57310}, goog:processID: 32388, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57310/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ba3d52ffcb64af45ac7524083a8cfb33]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.108)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ba3d52ffcb64af45ac7524083a8cfb33, getAlertText {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57310}, goog:processID: 32388, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57310/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ba3d52ffcb64af45ac7524083a8cfb33
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:825)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:829)
+at org.openqa.selenium.remote.RemoteWebDriver$RemoteTargetLocator.alert(RemoteWebDriver.java:1450)
+at com.exam.tests.ResultTest.submitExamWithoutAnswers(ResultTest.java:32)
+at com.exam.tests.ResultTest.verifyTotalQuestions(ResultTest.java:54)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTotalQuestions -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:37 IST" name="tearDown" finished-at="2026-12-18T09:32:37 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:37 IST" name="setup" finished-at="2026-12-18T09:32:40 IST" duration-ms="3172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCorrectAnswers()[pri:3, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:40 IST" name="verifyCorrectAnswers" finished-at="2026-12-18T09:32:41 IST" duration-ms="1040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCorrectAnswers -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:41 IST" name="tearDown" finished-at="2026-12-18T09:32:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:41 IST" name="setup" finished-at="2026-12-18T09:32:44 IST" duration-ms="2343" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyWrongAnswers()[pri:4, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:44 IST" name="verifyWrongAnswers" finished-at="2026-12-18T09:32:45 IST" duration-ms="985" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWrongAnswers -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:45 IST" name="tearDown" finished-at="2026-12-18T09:32:45 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:45 IST" name="setup" finished-at="2026-12-18T09:32:47 IST" duration-ms="2517" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyExamScore()[pri:5, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:47 IST" name="verifyExamScore" finished-at="2026-12-18T09:32:48 IST" duration-ms="394" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchWindowException">
+            <message>
+              <![CDATA[no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.108)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [efacf55a79d5a944725aa3f60744c582, findElement {value=loginBtn, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56703}, goog:processID: 22864, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56703/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: efacf55a79d5a944725aa3f60744c582]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.108)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [efacf55a79d5a944725aa3f60744c582, findElement {value=loginBtn, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56703}, goog:processID: 22864, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56703/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: efacf55a79d5a944725aa3f60744c582
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:496)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:490)
+at com.exam.tests.ResultTest.studentLogin(ResultTest.java:20)
+at com.exam.tests.ResultTest.submitExamWithoutAnswers(ResultTest.java:26)
+at com.exam.tests.ResultTest.verifyExamScore(ResultTest.java:114)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyExamScore -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:48 IST" name="tearDown" finished-at="2026-12-18T09:32:48 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:48 IST" name="setup" finished-at="2026-12-18T09:32:50 IST" duration-ms="2502" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyFailStatus()[pri:6, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:50 IST" name="verifyFailStatus" finished-at="2026-12-18T09:32:50 IST" duration-ms="211" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchWindowException">
+            <message>
+              <![CDATA[no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.108)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2a53e46ed763a26aef331d82fd41c35f, findElement {value=loginPassword, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53510}, goog:processID: 25344, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53510/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2a53e46ed763a26aef331d82fd41c35f]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.108)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2a53e46ed763a26aef331d82fd41c35f, findElement {value=loginPassword, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53510}, goog:processID: 25344, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53510/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2a53e46ed763a26aef331d82fd41c35f
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:496)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:490)
+at com.exam.tests.ResultTest.studentLogin(ResultTest.java:17)
+at com.exam.tests.ResultTest.submitExamWithoutAnswers(ResultTest.java:26)
+at com.exam.tests.ResultTest.verifyFailStatus(ResultTest.java:132)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFailStatus -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:50 IST" name="tearDown" finished-at="2026-12-18T09:32:50 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:50 IST" name="setup" finished-at="2026-12-18T09:32:53 IST" duration-ms="2767" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyBackToDashboard()[pri:7, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:53 IST" name="verifyBackToDashboard" finished-at="2026-12-18T09:32:54 IST" duration-ms="986" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchWindowException">
+            <message>
+              <![CDATA[no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.108)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ea974e29ccf3bf2b6a416a1ff9107a52, getAlertText {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65109}, goog:processID: 14944, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65109/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ea974e29ccf3bf2b6a416a1ff9107a52]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.108)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ea974e29ccf3bf2b6a416a1ff9107a52, getAlertText {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.108, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65109}, goog:processID: 14944, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65109/devtoo..., se:cdpVersion: 159.0.8154.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ea974e29ccf3bf2b6a416a1ff9107a52
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:825)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:829)
+at org.openqa.selenium.remote.RemoteWebDriver$RemoteTargetLocator.alert(RemoteWebDriver.java:1450)
+at com.exam.tests.ResultTest.submitExamWithoutAnswers(ResultTest.java:32)
+at com.exam.tests.ResultTest.verifyBackToDashboard(ResultTest.java:151)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBackToDashboard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.ResultTest@f5958c9]" started-at="2026-12-18T09:32:54 IST" name="tearDown" finished-at="2026-12-18T09:32:54 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.exam.tests.ResultTest -->
+      <class name="com.exam.tests.DashBoardTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.DashBoardTest@233795b6]" started-at="2026-12-18T09:32:54 IST" name="setup" finished-at="2026-12-18T09:32:56 IST" duration-ms="1677" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyDashboard()[pri:1, instance:com.exam.tests.DashBoardTest@233795b6]" started-at="2026-12-18T09:32:56 IST" name="verifyDashboard" finished-at="2026-12-18T09:32:57 IST" duration-ms="708" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDashboard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.DashBoardTest@233795b6]" started-at="2026-12-18T09:32:57 IST" name="tearDown" finished-at="2026-12-18T09:32:57 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.DashBoardTest@233795b6]" started-at="2026-12-18T09:32:57 IST" name="setup" finished-at="2026-12-18T09:32:58 IST" duration-ms="1781" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyStudentName()[pri:2, instance:com.exam.tests.DashBoardTest@233795b6]" started-at="2026-12-18T09:32:58 IST" name="verifyStudentName" finished-at="2026-12-18T09:32:59 IST" duration-ms="973" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStudentName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.DashBoardTest@233795b6]" started-at="2026-12-18T09:32:59 IST" name="tearDown" finished-at="2026-12-18T09:32:59 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.DashBoardTest@233795b6]" started-at="2026-12-18T09:32:59 IST" name="setup" finished-at="2026-12-18T09:33:01 IST" duration-ms="1673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyStudentUsername()[pri:3, instance:com.exam.tests.DashBoardTest@233795b6]" started-at="2026-12-18T09:33:01 IST" name="verifyStudentUsername" finished-at="2026-12-18T09:33:02 IST" duration-ms="550" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStudentUsername -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.DashBoardTest@233795b6]" started-at="2026-12-18T09:33:02 IST" name="tearDown" finished-at="2026-12-18T09:33:02 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.DashBoardTest@233795b6]" started-at="2026-12-18T09:33:02 IST" name="setup" finished-at="2026-12-18T09:33:04 IST" duration-ms="2137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyStudentEmail()[pri:4, instance:com.exam.tests.DashBoardTest@233795b6]" started-at="2026-12-18T09:33:04 IST" name="verifyStudentEmail" finished-at="2026-12-18T09:33:04 IST" duration-ms="639" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStudentEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.DashBoardTest@233795b6]" started-at="2026-12-18T09:33:04 IST" name="tearDown" finished-at="2026-12-18T09:33:04 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.exam.tests.DashBoardTest@233795b6]" started-at="2026-12-18T09:33:04 IST" name="setup" finished-at="2026-12-18T09:33:06 IST" duration-ms="1532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAvailableExam()[pri:5, instance:com.exam.tests.DashBoardTest@233795b6]" started-at="2026-12-18T09:33:06 IST" name="verifyAvailableExam" finished-at="2026-12-18T09:33:07 IST" duration-ms="885" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAvailableExam -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.exam.tests.DashBoardTest@233795b6]" started-at="2026-12-18T09:33:07 IST" name="tearDown" finished-at="2026-12-18T09:33:07 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.exam.tests.DashBoardTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

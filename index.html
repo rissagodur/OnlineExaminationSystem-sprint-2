@@ -1,0 +1,1118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Examination System</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    color: #263247;
+}
+
+header {
+    background: #1e3a8a;
+    color: white;
+    padding: 18px;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    background: white;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #0002;
+}
+
+h2, h3 {
+    color: #1e3a8a;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 11px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+.secondary {
+    background: #64748b;
+}
+
+.danger {
+    background: #dc2626;
+}
+
+.success {
+    background: #15803d;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.card {
+    background: #f1f5f9;
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 7px;
+}
+
+.question {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 7px;
+}
+
+.option {
+    display: block;
+    margin: 12px 0;
+}
+
+.option input {
+    width: auto;
+    margin-right: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: #dbeafe;
+}
+
+#timer {
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: right;
+}
+
+nav {
+    margin: 15px 0;
+}
+
+.message {
+    color: red;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #64748b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Online Examination System</h1>
+    <p>Student and Admin Portal</p>
+</header>
+
+
+<!-- MODULE 1: LOGIN AND REGISTRATION -->
+
+<div class="container" id="authPage">
+
+    <h2>Login Portal</h2>
+
+    <label>Select User Type</label>
+
+    <select id="userType">
+        <option value="student">Student</option>
+        <option value="admin">Admin</option>
+    </select>
+
+    <div id="loginForm">
+
+        <h3>Login</h3>
+
+        <input type="text" id="loginUsername"
+               placeholder="Enter Username">
+
+        <input type="password" id="loginPassword"
+               placeholder="Enter Password">
+
+        <button id="loginBtn">Login</button>
+
+        <p id="loginMessage" class="message"></p>
+
+        <p>New Student?
+            <button class="secondary" id="showRegister">
+                Register Here
+            </button>
+        </p>
+
+        <div class="card">
+            <b>Demo Student:</b> student123 / student@123
+            <br><br>
+            <b>Demo Admin:</b> admin / admin123
+        </div>
+
+    </div>
+
+
+    <div id="registerForm" class="hidden">
+
+        <h3>Student Registration</h3>
+
+        <input type="text" id="regName"
+               placeholder="Enter Full Name">
+
+        <input type="text" id="regUsername"
+               placeholder="Create Username">
+
+        <input type="email" id="regEmail"
+               placeholder="Enter Email">
+
+        <input type="password" id="regPassword"
+               placeholder="Create Password">
+
+        <button id="registerBtn">Register</button>
+
+        <button class="secondary" id="backLogin">
+            Back to Login
+        </button>
+
+        <p id="registerMessage" class="message"></p>
+
+    </div>
+
+</div>
+
+
+<!-- MODULE 2: STUDENT DASHBOARD -->
+
+<div class="container hidden" id="studentDashboard">
+
+    <h2>Student Dashboard</h2>
+
+    <div class="card">
+        <h3>Welcome, <span id="studentName"></span></h3>
+        <p>Username: <span id="studentUsername"></span></p>
+        <p>Email: <span id="studentEmail"></span></p>
+    </div>
+
+    <h3>Available Examinations</h3>
+
+    <div class="card">
+        <h3>Java Programming Examination</h3>
+        <p>Total Questions: <span id="examQuestionCount"></span></p>
+        <p>Duration: 10 Minutes</p>
+        <p>Passing Marks: 50%</p>
+
+        <h4>Instructions</h4>
+        <ul>
+            <li>Read each question carefully.</li>
+            <li>Select one correct answer.</li>
+            <li>Each question carries one mark.</li>
+            <li>Submit the exam before time expires.</li>
+        </ul>
+
+        <button id="startExamBtn">Start Examination</button>
+    </div>
+
+    <h3>My Previous Results</h3>
+
+    <div id="studentPreviousResults"></div>
+
+    <button class="danger" id="studentLogout">Logout</button>
+
+</div>
+
+
+<!-- MODULE 3: EXAMINATION -->
+
+<div class="container hidden" id="examPage">
+
+    <h2>Java Programming Examination</h2>
+
+    <p id="timer">Time Left: 10:00</p>
+
+    <p>
+        Question <span id="questionNumber"></span>
+        of <span id="totalQuestions"></span>
+    </p>
+
+    <div id="questionArea"></div>
+
+    <button class="secondary" id="previousBtn">
+        Previous
+    </button>
+
+    <button id="nextBtn">
+        Next
+    </button>
+
+    <button class="success" id="submitExamBtn">
+        Submit Examination
+    </button>
+
+</div>
+
+
+<!-- MODULE 4: RESULT -->
+
+<div class="container hidden" id="resultPage">
+
+    <h2>Examination Result</h2>
+
+    <div class="card">
+        <h3 id="resultStudent"></h3>
+
+        <p>Total Questions:
+            <span id="resultTotal"></span>
+        </p>
+
+        <p>Correct Answers:
+            <span id="correctAnswers"></span>
+        </p>
+
+        <p>Wrong Answers:
+            <span id="wrongAnswers"></span>
+        </p>
+
+        <h2>Score: <span id="resultScore"></span></h2>
+
+        <h3 id="passStatus"></h3>
+    </div>
+
+    <button id="backDashboardBtn">
+        Back to Dashboard
+    </button>
+
+    <button class="danger" id="resultLogout">
+        Logout
+    </button>
+
+</div>
+
+
+<!-- MODULE 5: ADMIN DASHBOARD -->
+
+<div class="container hidden" id="adminDashboard">
+
+    <h2>Admin Dashboard</h2>
+
+    <h3>Welcome Administrator!</h3>
+
+    <div class="card">
+        <h3>System Statistics</h3>
+        <p>Registered Students:
+            <span id="totalStudents">0</span>
+        </p>
+
+        <p>Total Questions:
+            <span id="totalQuestionsAdmin">0</span>
+        </p>
+
+        <p>Total Results:
+            <span id="totalResults">0</span>
+        </p>
+    </div>
+
+
+    <h3>Registered Students</h3>
+
+    <div id="studentTable"></div>
+
+
+    <h3>Add New Examination Question</h3>
+
+    <div class="card">
+
+        <input type="text" id="newQuestion"
+               placeholder="Enter Question">
+
+        <input type="text" id="optionA"
+               placeholder="Option A">
+
+        <input type="text" id="optionB"
+               placeholder="Option B">
+
+        <input type="text" id="optionC"
+               placeholder="Option C">
+
+        <input type="text" id="optionD"
+               placeholder="Option D">
+
+        <label>Correct Answer</label>
+
+        <select id="correctOption">
+            <option value="">Select Correct Option</option>
+            <option value="0">Option A</option>
+            <option value="1">Option B</option>
+            <option value="2">Option C</option>
+            <option value="3">Option D</option>
+        </select>
+
+        <button id="addQuestionBtn">
+            Add Question
+        </button>
+
+        <p id="questionMessage"></p>
+
+    </div>
+
+
+    <h3>Examination Questions</h3>
+
+    <div id="adminQuestionList"></div>
+
+
+    <h3>Student Examination Results</h3>
+
+    <div id="adminResultTable"></div>
+
+    <button class="danger" id="adminLogout">
+        Logout
+    </button>
+
+</div>
+
+
+<footer>
+    Online Examination System | Demo Mini Project
+</footer>
+
+
+<script>
+
+// INITIAL DATA
+
+const defaultQuestions = [
+    {
+        question: "Which keyword is used to inherit a class in Java?",
+        options: ["extends", "implements", "this", "super"],
+        answer: 0
+    },
+    {
+        question: "Which method is the starting point of Java?",
+        options: ["start()", "main()", "run()", "execute()"],
+        answer: 1
+    },
+    {
+        question: "Which keyword creates an object in Java?",
+        options: ["class", "void", "new", "static"],
+        answer: 2
+    },
+    {
+        question: "Which of the following is not a primitive data type?",
+        options: ["int", "float", "String", "char"],
+        answer: 2
+    },
+    {
+        question: "Which keyword is used to create a subclass?",
+        options: ["extends", "return", "break", "final"],
+        answer: 0
+    }
+];
+
+function getData(key, fallback) {
+    try {
+        const value = localStorage.getItem(key);
+        return value === null ? fallback : JSON.parse(value);
+    } catch (error) {
+        return fallback;
+    }
+}
+
+function saveData(key, value) {
+    localStorage.setItem(key, JSON.stringify(value));
+}
+
+let students = getData("examStudents", [
+    {
+        name: "Demo Student",
+        username: "student123",
+        email: "student@gmail.com",
+        password: "student@123"
+    }
+]);
+
+let questions = getData("examQuestions", defaultQuestions);
+let results = getData("examResults", []);
+
+let currentUser = null;
+let currentQuestion = 0;
+let answers = [];
+let timerInterval = null;
+let timeLeft = 600;
+let examSubmitted = false;
+
+
+// COMMON PAGE FUNCTIONS
+
+function showPage(pageId) {
+
+    const pages = [
+        "authPage",
+        "studentDashboard",
+        "examPage",
+        "resultPage",
+        "adminDashboard"
+    ];
+
+    pages.forEach(function(id) {
+        document.getElementById(id).classList.add("hidden");
+    });
+
+    document.getElementById(pageId).classList.remove("hidden");
+}
+
+function clearTimer() {
+    if (timerInterval !== null) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+    }
+}
+
+
+// REGISTRATION
+
+document.getElementById("showRegister").onclick = function() {
+
+    document.getElementById("loginForm").classList.add("hidden");
+    document.getElementById("registerForm").classList.remove("hidden");
+
+};
+
+document.getElementById("backLogin").onclick = function() {
+
+    document.getElementById("registerForm").classList.add("hidden");
+    document.getElementById("loginForm").classList.remove("hidden");
+
+};
+
+document.getElementById("registerBtn").onclick = function() {
+
+    let name = document.getElementById("regName").value.trim();
+    let username = document.getElementById("regUsername").value.trim();
+    let email = document.getElementById("regEmail").value.trim();
+    let password = document.getElementById("regPassword").value;
+
+    let message = document.getElementById("registerMessage");
+
+    if (!name || !username || !email || !password) {
+        message.innerText = "Please fill all fields.";
+        return;
+    }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        message.innerText = "Enter a valid email address.";
+        return;
+    }
+
+    if (password.length < 6) {
+        message.innerText = "Password must contain at least 6 characters.";
+        return;
+    }
+
+    let exists = students.some(function(student) {
+        return student.username.toLowerCase() === username.toLowerCase();
+    });
+
+    if (exists) {
+        message.innerText = "Username already exists.";
+        return;
+    }
+
+    students.push({
+        name: name,
+        username: username,
+        email: email,
+        password: password
+    });
+
+    saveData("examStudents", students);
+
+    message.style.color = "green";
+    message.innerText = "Registration successful! Please login.";
+
+    document.getElementById("regName").value = "";
+    document.getElementById("regUsername").value = "";
+    document.getElementById("regEmail").value = "";
+    document.getElementById("regPassword").value = "";
+
+};
+
+
+// LOGIN
+
+document.getElementById("loginBtn").onclick = function() {
+
+    let type = document.getElementById("userType").value;
+
+    let username = document.getElementById("loginUsername").value.trim();
+    let password = document.getElementById("loginPassword").value;
+
+    let message = document.getElementById("loginMessage");
+
+    if (type === "admin") {
+
+        if (username === "admin" && password === "admin123") {
+
+            showAdminDashboard();
+
+        } else {
+            message.innerText = "Invalid Admin Username or Password.";
+        }
+
+    } else {
+
+        let student = students.find(function(s) {
+            return s.username === username && s.password === password;
+        });
+
+        if (student) {
+
+            currentUser = student;
+            showStudentDashboard();
+
+        } else {
+
+            message.innerText = "Invalid Student Username or Password.";
+
+        }
+    }
+
+};
+
+
+// STUDENT DASHBOARD
+
+function showStudentDashboard() {
+
+    showPage("studentDashboard");
+
+    document.getElementById("studentName").innerText = currentUser.name;
+
+    document.getElementById("studentUsername").innerText = currentUser.username;
+
+    document.getElementById("studentEmail").innerText = currentUser.email;
+
+    document.getElementById("examQuestionCount").innerText = questions.length;
+
+    let myResults = results.filter(function(result) {
+        return result.username === currentUser.username;
+    });
+
+    let html = "";
+
+    if (myResults.length === 0) {
+        html = "<p>No previous examination results.</p>";
+    } else {
+
+        myResults.forEach(function(result) {
+            html += `
+                <div class="card">
+                    <p>Score: ${result.score}/${result.total}</p>
+                    <p>Status: ${result.status}</p>
+                    <p>Date: ${result.date}</p>
+                </div>
+            `;
+        });
+
+    }
+
+    document.getElementById("studentPreviousResults").innerHTML = html;
+
+}
+
+
+// START EXAMINATION
+
+document.getElementById("startExamBtn").onclick = function() {
+
+    if (questions.length === 0) {
+        alert("No examination questions available.");
+        return;
+    }
+
+    currentQuestion = 0;
+    answers = new Array(questions.length).fill(null);
+    timeLeft = 600;
+    examSubmitted = false;
+
+    showPage("examPage");
+
+    displayQuestion();
+    startTimer();
+
+};
+
+
+// DISPLAY QUESTION
+
+function displayQuestion() {
+
+    let q = questions[currentQuestion];
+
+    document.getElementById("questionNumber").innerText =
+        currentQuestion + 1;
+
+    document.getElementById("totalQuestions").innerText =
+        questions.length;
+
+    let html = `
+        <div class="question">
+            <h3>${currentQuestion + 1}. ${escapeHTML(q.question)}</h3>
+    `;
+
+    q.options.forEach(function(option, index) {
+
+        let checked = answers[currentQuestion] === index ? "checked" : "";
+
+        html += `
+            <label class="option">
+                <input type="radio"
+                    name="answer"
+                    value="${index}"
+                    ${checked}>
+                ${String.fromCharCode(65 + index)}.
+                ${escapeHTML(option)}
+            </label>
+        `;
+
+    });
+
+    html += "</div>";
+
+    document.getElementById("questionArea").innerHTML = html;
+
+    document.querySelectorAll('input[name="answer"]').forEach(function(input) {
+
+        input.onchange = function() {
+            answers[currentQuestion] = Number(input.value);
+        };
+
+    });
+
+    document.getElementById("previousBtn").disabled =
+        currentQuestion === 0;
+
+    document.getElementById("nextBtn").disabled =
+        currentQuestion === questions.length - 1;
+
+}
+
+
+// HTML TEXT SAFETY
+
+function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, function(char) {
+        return {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;"
+        }[char];
+    });
+}
+
+
+// NEXT AND PREVIOUS QUESTIONS
+
+document.getElementById("nextBtn").onclick = function() {
+
+    if (currentQuestion < questions.length - 1) {
+        currentQuestion++;
+        displayQuestion();
+    }
+
+};
+
+document.getElementById("previousBtn").onclick = function() {
+
+    if (currentQuestion > 0) {
+        currentQuestion--;
+        displayQuestion();
+    }
+
+};
+
+
+// TIMER
+
+function startTimer() {
+
+    clearTimer();
+
+    updateTimer();
+
+    timerInterval = setInterval(function() {
+
+        timeLeft--;
+
+        updateTimer();
+
+        if (timeLeft <= 0) {
+            clearTimer();
+            submitExam();
+            alert("Time is over! Your examination has been submitted.");
+        }
+
+    }, 1000);
+
+}
+
+function updateTimer() {
+
+    let minutes = Math.floor(timeLeft / 60);
+    let seconds = timeLeft % 60;
+
+    document.getElementById("timer").innerText =
+        "Time Left: " +
+        String(minutes).padStart(2, "0") + ":" +
+        String(seconds).padStart(2, "0");
+
+}
+
+
+// SUBMIT EXAMINATION
+
+document.getElementById("submitExamBtn").onclick = function() {
+
+    if (confirm("Are you sure you want to submit the examination?")) {
+        submitExam();
+    }
+
+};
+
+function submitExam() {
+
+    if (examSubmitted) return;
+
+    examSubmitted = true;
+    clearTimer();
+
+    let score = 0;
+
+    answers.forEach(function(answer, index) {
+
+        if (answer === questions[index].answer) {
+            score++;
+        }
+
+    });
+
+    let wrong = questions.length - score;
+
+    let percentage = (score / questions.length) * 100;
+
+    let status = percentage >= 50 ? "PASS" : "FAIL";
+
+    let result = {
+        name: currentUser.name,
+        username: currentUser.username,
+        total: questions.length,
+        score: score,
+        wrong: wrong,
+        status: status,
+        date: new Date().toLocaleString()
+    };
+
+    results.push(result);
+
+    saveData("examResults", results);
+
+    showResult(result);
+
+}
+
+
+// RESULT MODULE
+
+function showResult(result) {
+
+    showPage("resultPage");
+
+    document.getElementById("resultStudent").innerText =
+        "Student Name: " + result.name;
+
+    document.getElementById("resultTotal").innerText =
+        result.total;
+
+    document.getElementById("correctAnswers").innerText =
+        result.score;
+
+    document.getElementById("wrongAnswers").innerText =
+        result.wrong;
+
+    document.getElementById("resultScore").innerText =
+        result.score + " / " + result.total;
+
+    document.getElementById("passStatus").innerText =
+        "Result: " + result.status;
+
+}
+
+document.getElementById("backDashboardBtn").onclick = function() {
+    showStudentDashboard();
+};
+
+document.getElementById("resultLogout").onclick = logout;
+document.getElementById("studentLogout").onclick = logout;
+document.getElementById("adminLogout").onclick = logout;
+
+
+// ADMIN DASHBOARD
+
+function showAdminDashboard() {
+
+    showPage("adminDashboard");
+
+    document.getElementById("totalStudents").innerText =
+        students.length;
+
+    document.getElementById("totalQuestionsAdmin").innerText =
+        questions.length;
+
+    document.getElementById("totalResults").innerText =
+        results.length;
+
+    displayStudents();
+    displayAdminQuestions();
+    displayResults();
+
+}
+
+
+// VIEW STUDENTS
+
+function displayStudents() {
+
+    let html = `
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Username</th>
+                <th>Email</th>
+            </tr>
+    `;
+
+    students.forEach(function(student) {
+
+        html += `
+            <tr>
+                <td>${escapeHTML(student.name)}</td>
+                <td>${escapeHTML(student.username)}</td>
+                <td>${escapeHTML(student.email)}</td>
+            </tr>
+        `;
+
+    });
+
+    html += "</table>";
+
+    document.getElementById("studentTable").innerHTML = html;
+
+}
+
+
+// ADD QUESTION
+
+document.getElementById("addQuestionBtn").onclick = function() {
+
+    let question = document.getElementById("newQuestion").value.trim();
+
+    let options = [
+        document.getElementById("optionA").value.trim(),
+        document.getElementById("optionB").value.trim(),
+        document.getElementById("optionC").value.trim(),
+        document.getElementById("optionD").value.trim()
+    ];
+
+    let answer = document.getElementById("correctOption").value;
+
+    let message = document.getElementById("questionMessage");
+
+    if (!question || options.some(function(option) {
+        return !option;
+    }) || answer === "") {
+
+        message.style.color = "red";
+        message.innerText = "Please fill all question fields.";
+        return;
+
+    }
+
+    questions.push({
+        question: question,
+        options: options,
+        answer: Number(answer)
+    });
+
+    saveData("examQuestions", questions);
+
+    message.style.color = "green";
+    message.innerText = "Question added successfully!";
+
+    document.getElementById("newQuestion").value = "";
+
+    ["optionA", "optionB", "optionC", "optionD"].forEach(function(id) {
+        document.getElementById(id).value = "";
+    });
+
+    document.getElementById("correctOption").value = "";
+
+    showAdminDashboard();
+
+    document.getElementById("questionMessage").style.color = "green";
+    document.getElementById("questionMessage").innerText =
+        "Question added successfully!";
+
+};
+
+
+// DISPLAY ADMIN QUESTIONS
+
+function displayAdminQuestions() {
+
+    let html = "";
+
+    questions.forEach(function(q, index) {
+
+        html += `
+            <div class="card">
+                <b>${index + 1}. ${escapeHTML(q.question)}</b>
+                <br><br>
+                <button class="danger"
+                    onclick="deleteQuestion(${index})">
+                    Delete Question
+                </button>
+            </div>
+        `;
+
+    });
+
+    document.getElementById("adminQuestionList").innerHTML =
+        html;
+
+}
+
+function deleteQuestion(index) {
+
+    if (confirm("Delete this question?")) {
+
+        questions.splice(index, 1);
+
+        saveData("examQuestions", questions);
+
+        showAdminDashboard();
+
+    }
+
+}
+
+
+// VIEW ALL RESULTS
+
+function displayResults() {
+
+    let html = `
+        <table>
+            <tr>
+                <th>Student</th>
+                <th>Score</th>
+                <th>Total</th>
+                <th>Status</th>
+            </tr>
+    `;
+
+    if (results.length === 0) {
+        html += `
+            <tr>
+                <td colspan="4">No results available.</td>
+            </tr>
+        `;
+    }
+
+    results.forEach(function(result) {
+
+        html += `
+            <tr>
+                <td>${escapeHTML(result.name)}</td>
+                <td>${result.score}</td>
+                <td>${result.total}</td>
+                <td>${escapeHTML(result.status)}</td>
+            </tr>
+        `;
+
+    });
+
+    html += "</table>";
+
+    document.getElementById("adminResultTable").innerHTML =
+        html;
+
+}
+
+
+// LOGOUT
+
+function logout() {
+
+    clearTimer();
+
+    currentUser = null;
+    answers = [];
+
+    document.getElementById("loginUsername").value = "";
+    document.getElementById("loginPassword").value = "";
+
+    document.getElementById("loginMessage").innerText = "";
+
+    document.getElementById("registerForm").classList.add("hidden");
+    document.getElementById("loginForm").classList.remove("hidden");
+
+    document.getElementById("userType").value = "student";
+
+    showPage("authPage");
+
+}
+
+</script>
+
+</body>
+</html>
